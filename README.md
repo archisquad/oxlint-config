@@ -1,4 +1,4 @@
-# @archisquad/oxlint-config
+# @bizwave/oxlint-config
 
 Shared [oxlint](https://oxc.rs/docs/guide/usage/linter.html) config. Built-in rules only, type-aware
 through [`tsrs`](https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-tsrs), plus the 12
@@ -7,7 +7,7 @@ through [`tsrs`](https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-t
 ## Install
 
 ```sh
-pnpm add -D @archisquad/oxlint-config oxlint@1.96.0 tsrs@7.1.0-rc.1
+pnpm add -D @bizwave/oxlint-config oxlint@1.96.0 tsrs@7.1.0-rc.1
 pnpm remove oxlint-tsgolint
 ```
 
@@ -20,7 +20,7 @@ pnpm remove oxlint-tsgolint
 Delete `.oxlintrc.json` and add `oxlint.config.ts`:
 
 ```ts
-import { base, vitest } from '@archisquad/oxlint-config'
+import { base, vitest } from '@bizwave/oxlint-config'
 import { defineConfig } from 'oxlint'
 
 export default defineConfig({

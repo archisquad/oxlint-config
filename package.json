@@ -1,11 +1,11 @@
 {
-  "name": "@archisquad/oxlint-config",
+  "name": "@bizwave/oxlint-config",
   "version": "0.1.0",
   "description": "Shared oxlint config: built-in rules, type-aware through tsrs, plus the quality/* type-escape rules.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/archisquad/oxlint-config.git"
+    "url": "git+https://github.com/bizwave-ai/oxlint-config.git"
   },
   "files": [
     "build"
