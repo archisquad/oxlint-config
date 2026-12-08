@@ -1,0 +1,47 @@
+{
+  "name": "@archisquad/oxlint-config",
+  "version": "0.1.0",
+  "description": "Shared oxlint config: built-in rules, type-aware through tsrs, plus the quality/* type-escape rules.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/archisquad/oxlint-config.git"
+  },
+  "files": [
+    "build"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "default": "./build/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepublishOnly": "pnpm build",
+    "test": "pnpm build && node --test test/oxlint-config.test.ts",
+    "test:update": "pnpm build && node --test --test-update-snapshots test/oxlint-config.test.ts",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "@nkzw/oxlint-config": "4.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "tsrs": "7.1.0-rc.1",
+    "typescript": "^6.0.3",
+    "vitest": "5.1.2"
+  },
+  "peerDependencies": {
+    "oxlint": "1.96.0",
+    "tsrs": "7.1.0-rc.1"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "packageManager": "pnpm@12.25.1"
+}

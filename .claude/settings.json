@@ -1,0 +1,20 @@
+{
+  "enabledPlugins": {
+    "fd3@cc-toolkit": true,
+    "code-review@cc-toolkit": true,
+    "dev-kit@cc-toolkit": true,
+    "code-story@cc-toolkit": true,
+    "anti-slop@cc-toolkit": true,
+    "pr-proof@cc-toolkit": true,
+    "tester@cc-toolkit": true,
+    "code-index@cc-toolkit": true
+  },
+  "extraKnownMarketplaces": {
+    "cc-toolkit": {
+      "source": {
+        "source": "github",
+        "repo": "grixu/cc-toolkit"
+      }
+    }
+  }
+}
