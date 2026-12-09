@@ -1,4 +1,76 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"]
+  "extends": ["config:recommended"],
+  "semanticCommits": "enabled",
+  "automerge": false,
+  "minimumReleaseAge": "3 days",
+  "minimumReleaseAgeBehaviour": "timestamp-required",
+  "internalChecksFilter": "strict",
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["minor"],
+      "minimumReleaseAge": "7 days"
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "minimumReleaseAge": "14 days"
+    },
+    {
+      "matchDatasources": ["npm"],
+      "matchPackageNames": ["vitest", "@vitest/*", "vitest-*"],
+      "groupName": "vitest",
+      "groupSlug": "vitest"
+    },
+    {
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "vite",
+        "vite-*",
+        "@vitejs/*",
+        "@voidzero-dev/vite-plus*",
+        "rolldown",
+        "rolldown-*",
+        "@rolldown/*",
+        "tsdown",
+        "tsdown-*",
+        "@tsdown/*"
+      ],
+      "groupName": "vite build tools",
+      "groupSlug": "vite-build-tools"
+    },
+    {
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "oxlint",
+        "oxlint-*",
+        "@oxlint/*",
+        "@*/oxlint-*",
+        "oxfmt",
+        "@oxfmt/*",
+        "tsrs",
+        "@tsrs/*"
+      ],
+      "groupName": "oxlint tooling",
+      "groupSlug": "oxlint-tooling"
+    },
+    {
+      "matchManagers": ["npm", "nvm"],
+      "matchPackageNames": ["node", "@types/node"],
+      "groupName": "node runtime and types",
+      "groupSlug": "node-runtime"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "github actions",
+      "groupSlug": "github-actions"
+    },
+    {
+      "matchPackageNames": ["*"],
+      "separateMajorMinor": true,
+      "separateMinorPatch": false
+    }
+  ]
 }
