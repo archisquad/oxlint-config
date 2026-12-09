@@ -1,6 +1,6 @@
 {
   "name": "@bizwave/oxlint-config",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shared oxlint config: built-in rules, type-aware through tsrs, plus the quality/* type-escape rules.",
   "license": "MIT",
   "repository": {
