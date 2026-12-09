@@ -43,16 +43,7 @@
     },
     {
       "matchDatasources": ["npm"],
-      "matchPackageNames": [
-        "oxlint",
-        "oxlint-*",
-        "@oxlint/*",
-        "@*/oxlint-*",
-        "oxfmt",
-        "@oxfmt/*",
-        "tsrs",
-        "@tsrs/*"
-      ],
+      "matchPackageNames": ["oxlint", "oxlint-*", "@oxlint/*", "@*/oxlint-*", "oxfmt", "@oxfmt/*", "tsrs", "@tsrs/*"],
       "groupName": "oxlint tooling",
       "groupSlug": "oxlint-tooling"
     },
