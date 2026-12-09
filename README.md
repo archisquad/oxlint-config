@@ -58,5 +58,5 @@ pnpm fmt
 `test/oxlint-config.test.ts.snapshot` holds the effective config of a backend, a backend with
 Vitest and a Vue repo. Review its diff in every rule change and every Renovate bump.
 
-Publish: bump `version`, push a `v*` tag; the `Publish` workflow runs the tests and publishes with
-the `NPM_TOKEN` secret.
+Publish: bump `version`, push a `v*` tag; the `Publish` workflow runs the tests and publishes through
+npm trusted publishing (GitHub OIDC), so no npm token is stored in the repo.
