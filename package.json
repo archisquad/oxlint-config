@@ -32,13 +32,13 @@
     "@types/node": "^24.19.4",
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
-    "tsrs": "7.1.0-rc.1",
+    "tsrs": "7.1.0-rc.2",
     "typescript": "^6.0.3",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
     "oxlint": "1.96.0",
-    "tsrs": "7.1.0-rc.1"
+    "tsrs": "7.1.0-rc.2"
   },
   "engines": {
     "node": ">=22.18"

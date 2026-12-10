@@ -10,7 +10,7 @@ exports[`effective config > of a backend repo matches the snapshot 1`] = `
   "jsPlugins": [
     {
       "name": "quality",
-      "specifier": "file://<root>/node_modules/.pnpm/@nkzw+oxlint-config@4.1.1_oxlint@1.96.0_tsrs@7.1.0-rc.1/node_modules/@nkzw/oxlint-config/quality/index.js"
+      "specifier": "file://<root>/node_modules/@nkzw/oxlint-config/quality/index.js"
     }
   ],
   "categories": {
@@ -411,7 +411,7 @@ exports[`effective config > of a backend-vitest repo matches the snapshot 1`] = 
   "jsPlugins": [
     {
       "name": "quality",
-      "specifier": "file://<root>/node_modules/.pnpm/@nkzw+oxlint-config@4.1.1_oxlint@1.96.0_tsrs@7.1.0-rc.1/node_modules/@nkzw/oxlint-config/quality/index.js"
+      "specifier": "file://<root>/node_modules/@nkzw/oxlint-config/quality/index.js"
     }
   ],
   "categories": {
@@ -866,7 +866,7 @@ exports[`effective config > of a vue repo matches the snapshot 1`] = `
   "jsPlugins": [
     {
       "name": "quality",
-      "specifier": "file://<root>/node_modules/.pnpm/@nkzw+oxlint-config@4.1.1_oxlint@1.96.0_tsrs@7.1.0-rc.1/node_modules/@nkzw/oxlint-config/quality/index.js"
+      "specifier": "file://<root>/node_modules/@nkzw/oxlint-config/quality/index.js"
     }
   ],
   "categories": {

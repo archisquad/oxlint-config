@@ -100,7 +100,10 @@ describe('vue', () => {
 
 function printConfig(consumer: Consumer): unknown {
   const output = runOxlint(consumer, ['--print-config'])
-  return JSON.parse(output.replaceAll(repoRoot, '<root>/'))
+  const normalized = output
+    .replaceAll(repoRoot, '<root>/')
+    .replaceAll(/file:\/\/<root>\/node_modules\/\.pnpm\/[^/]+\/node_modules\//g, 'file://<root>/node_modules/')
+  return JSON.parse(normalized)
 }
 
 function ruleCodes(consumer: Consumer, filename: string): string[] {
